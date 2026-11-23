@@ -5,24 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>BusView — Smart School Transportation Platform | Synerbit OPC Private Limited</title>
   
+  <!-- Canonical & Search Engine Directives -->
+  <link rel="canonical" href="https://www.busview.in/" />
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1" />
+
   <!-- Primary Meta Tags -->
   <meta name="title" content="BusView — Smart School Transportation Platform | Live Bus Tracking" />
-  <meta name="description" content="BusView connects schools, parents, and drivers with live school bus tracking, accurate arrival estimates, and centralized transportation management. A technology initiative by Synerbit OPC Private Limited." />
-  <meta name="keywords" content="BusView, school bus tracking, live school bus tracker, school transportation management, Synerbit OPC Private Limited, parent bus app, school transport software, school bus ETA" />
+  <meta name="description" content="BusView connects schools, parents, and drivers with live school bus tracking, accurate arrival estimates (ETA), and centralized transportation management. An initiative by Synerbit OPC Private Limited." />
+  <meta name="keywords" content="BusView, school bus tracking, live school bus tracker, school transportation management, Synerbit OPC Private Limited, parent bus app, school transport software, school bus ETA, GPS fleet monitoring" />
   <meta name="author" content="Synerbit OPC Private Limited" />
   <meta name="theme-color" content="#1264E8" />
 
   <!-- Open Graph / Facebook -->
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="BusView" />
+  <meta property="og:url" content="https://www.busview.in/" />
   <meta property="og:title" content="BusView — Smart School Transportation Platform" />
-  <meta property="og:description" content="Every School Journey, Within Your View. Live school bus tracking and arrival updates for schools and parents." />
-  <meta property="og:image" content="/logo.png" />
+  <meta property="og:description" content="Every School Journey, Within Your View. Live school bus tracking, accurate arrival estimates, and centralized fleet control for schools and parents. By Synerbit." />
+  <meta property="og:image" content="https://www.busview.in/og-image.png" />
+  <meta property="og:image:width" content="1024" />
+  <meta property="og:image:height" content="1006" />
+  <meta property="og:locale" content="en_US" />
 
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:url" content="https://www.busview.in/" />
   <meta name="twitter:title" content="BusView — Smart School Transportation Platform" />
-  <meta name="twitter:description" content="Connect schools, parents, and drivers with live bus tracking and arrival updates." />
-  <meta name="twitter:image" content="/logo.png" />
+  <meta name="twitter:description" content="Connect schools, parents, and drivers with live bus tracking, real-time arrival alerts, and central fleet management. Built by Synerbit." />
+  <meta name="twitter:image" content="https://www.busview.in/og-image.png" />
 
   <!-- Fonts: Plus Jakarta Sans & Inter -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -40,33 +51,174 @@
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="/src/style.css" />
 
-  <!-- Structured Data: Organization & SoftwareApplication -->
+  <!-- Structured Data: WebSite, Organization, SoftwareApplication, SiteNavigationElement & FAQPage for Rich Sitelinks -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@graph": [
       {
+        "@type": "WebSite",
+        "@id": "https://www.busview.in/#website",
+        "name": "BusView",
+        "alternateName": ["BusView Platform", "BusView School Bus Tracking", "Synerbit BusView"],
+        "url": "https://www.busview.in",
+        "inLanguage": "en",
+        "description": "Smart school transportation platform connecting schools, parents, and drivers with live GPS tracking and arrival estimates.",
+        "publisher": {
+          "@id": "https://www.busview.in/#organization"
+        },
+        "potentialAction": {
+          "@type": "SearchAction",
+          "target": "https://www.busview.in/?q={search_term_string}",
+          "query-input": "required name=search_term_string"
+        }
+      },
+      {
         "@type": "Organization",
-        "@id": "https://busview.in/#organization",
+        "@id": "https://www.busview.in/#organization",
         "name": "Synerbit OPC Private Limited",
-        "url": "https://busview.in",
-        "logo": "https://busview.in/assets/busview-logo.svg",
-        "description": "Technology company building practical digital solutions for everyday challenges in school transportation."
+        "legalName": "Synerbit OPC Private Limited",
+        "alternateName": "Synerbit",
+        "url": "https://www.busview.in",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.busview.in/logo.png",
+          "width": 1024,
+          "height": 1006
+        },
+        "description": "Technology company building practical, dependable digital software and mobility solutions for everyday challenges in school transportation.",
+        "email": "contact@busview.in",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "email": "contact@busview.in",
+            "contactType": "Customer Support and Institutional Inquiries",
+            "availableLanguage": ["English", "Hindi"]
+          }
+        ],
+        "address": {
+          "@type": "PostalAddress",
+          "addressCountry": "IN"
+        }
       },
       {
         "@type": "SoftwareApplication",
+        "@id": "https://www.busview.in/#software",
         "name": "BusView",
         "operatingSystem": "Web, iOS, Android",
         "applicationCategory": "EducationalApplication, TransportationApplication",
+        "description": "Live school bus tracking, accurate arrival estimates, and centralized fleet operations for schools and parents.",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "INR",
-          "description": "Free School Pilot Programme"
+          "description": "Zero-Cost 30-Day School Pilot Programme"
         },
         "creator": {
-          "@id": "https://busview.in/#organization"
+          "@id": "https://www.busview.in/#organization"
         }
+      },
+      {
+        "@type": "ItemList",
+        "@id": "https://www.busview.in/#sitelinks",
+        "name": "BusView Navigation Sitelinks",
+        "itemListElement": [
+          {
+            "@type": "SiteNavigationElement",
+            "position": 1,
+            "name": "For Schools",
+            "description": "Centralized fleet management, live bus tracking, and inquiry reduction for school administrators.",
+            "url": "https://www.busview.in/for-schools"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 2,
+            "name": "For Parents",
+            "description": "Real-time school bus tracking, live ETA countdown, and instant arrival notifications.",
+            "url": "https://www.busview.in/for-parents"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 3,
+            "name": "Features",
+            "description": "Explore core capabilities including real-time GPS, route monitoring, and driver dispatch.",
+            "url": "https://www.busview.in/features"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 4,
+            "name": "How It Works",
+            "description": "3-step simple integration architecture: School Setup, Driver Dispatch, and Parent Visibility.",
+            "url": "https://www.busview.in/how-it-works"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 5,
+            "name": "Free Pilot Programme",
+            "description": "Apply for a 30-day zero-cost school bus tracking pilot for your institution.",
+            "url": "https://www.busview.in/pilot"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 6,
+            "name": "Contact Us",
+            "description": "Get in touch with the BusView team at contact@busview.in for demos and institutional pilots.",
+            "url": "https://www.busview.in/contact"
+          },
+          {
+            "@type": "SiteNavigationElement",
+            "position": 7,
+            "name": "About Synerbit",
+            "description": "Learn about Synerbit OPC Private Limited and the mission behind the BusView platform.",
+            "url": "https://www.busview.in/about"
+          }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://www.busview.in/#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "What is BusView?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BusView is a smart school transportation platform developed by Synerbit OPC Private Limited. It connects schools, parents, and drivers with live GPS tracking, dynamic arrival estimates (ETA), and centralized route management."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How does BusView help schools reduce transportation inquiries?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BusView provides a centralized admin dashboard for school transport coordinators and gives parents real-time visibility into their child's bus location. Parents check live arrival times on their phones, drastically cutting daily phone calls to the school front desk."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do parents track their children's school bus?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Parents access the BusView interface to view their assigned school bus moving in real time on an interactive map. They receive automated notifications when the bus approaches their pickup or drop-off stop."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Is there a free pilot program available for schools?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes. Synerbit OPC Private Limited offers a 30-day zero-cost institutional pilot program with hands-on setup, route configuration, and driver orientation for eligible schools."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Who develops and supports the BusView platform?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "BusView is engineered, operated, and supported by Synerbit OPC Private Limited. Direct institutional support is available at contact@busview.in."
+            }
+          }
+        ]
       }
     ]
   }
@@ -88,18 +240,18 @@
       <nav aria-label="Main Navigation">
         <ul class="nav-links">
           <li class="nav-item"><a href="/" class="active">Home</a></li>
-          <li class="nav-item"><a href="/for-schools.html">For Schools</a></li>
-          <li class="nav-item"><a href="/for-parents.html">For Parents</a></li>
-          <li class="nav-item"><a href="/features.html">Features</a></li>
-          <li class="nav-item"><a href="/how-it-works.html">How It Works</a></li>
-          <li class="nav-item"><a href="/about.html">About Us</a></li>
-          <li class="nav-item"><a href="/contact.html">Contact</a></li>
+          <li class="nav-item"><a href="/for-schools">For Schools</a></li>
+          <li class="nav-item"><a href="/for-parents">For Parents</a></li>
+          <li class="nav-item"><a href="/features">Features</a></li>
+          <li class="nav-item"><a href="/how-it-works">How It Works</a></li>
+          <li class="nav-item"><a href="/about">About Us</a></li>
+          <li class="nav-item"><a href="/contact">Contact</a></li>
         </ul>
       </nav>
 
       <!-- Right: Action CTAs -->
       <div class="nav-actions">
-        <a href="/contact.html" class="btn btn-secondary btn-sm">Contact Us</a>
+        <a href="/contact" class="btn btn-secondary btn-sm">Contact Us</a>
         <button class="btn btn-primary btn-sm" data-open-modal="enquiry" data-interest="Product Demonstration">
           Request a Demo
         </button>
@@ -118,12 +270,12 @@
     <!-- Mobile Navigation Drawer -->
     <div class="mobile-drawer">
       <a href="/">Home</a>
-      <a href="/for-schools.html">For Schools</a>
-      <a href="/for-parents.html">For Parents</a>
-      <a href="/features.html">Features</a>
-      <a href="/how-it-works.html">How It Works</a>
-      <a href="/about.html">About Us</a>
-      <a href="/contact.html">Contact Us</a>
+      <a href="/for-schools">For Schools</a>
+      <a href="/for-parents">For Parents</a>
+      <a href="/features">Features</a>
+      <a href="/how-it-works">How It Works</a>
+      <a href="/about">About Us</a>
+      <a href="/contact">Contact Us</a>
       <a href="#pilot-section" class="btn btn-teal btn-sm" style="margin-top: 10px;">Join Free Pilot</a>
       <button class="btn btn-primary" data-open-modal="enquiry" data-interest="Product Demonstration">
         Request a Demo
@@ -432,7 +584,7 @@
               </ul>
 
               <div style="margin-top: 24px;">
-                <a href="/for-schools.html" class="btn btn-secondary" style="width: 100%;">
+                <a href="/for-schools" class="btn btn-secondary" style="width: 100%;">
                   Explore School Benefits &rarr;
                 </a>
               </div>
@@ -470,7 +622,7 @@
               </ul>
 
               <div style="margin-top: 24px;">
-                <a href="/for-parents.html" class="btn btn-secondary" style="width: 100%;">
+                <a href="/for-parents" class="btn btn-secondary" style="width: 100%;">
                   Explore Parent App &rarr;
                 </a>
               </div>
@@ -1067,7 +1219,7 @@
             </p>
             
             <div style="margin-top: 24px;">
-              <a href="/about.html" class="btn btn-secondary">
+              <a href="/about" class="btn btn-secondary">
                 Learn More About Our Company &rarr;
               </a>
             </div>
@@ -1445,12 +1597,12 @@
         <div>
           <div class="footer-col-title">Platform</div>
           <ul class="footer-links-list">
-            <li><a href="/for-schools.html">For Schools</a></li>
-            <li><a href="/for-parents.html">For Parents</a></li>
-            <li><a href="/features.html">Core Features</a></li>
-            <li><a href="/how-it-works.html">How It Works</a></li>
+            <li><a href="/for-schools">For Schools</a></li>
+            <li><a href="/for-parents">For Parents</a></li>
+            <li><a href="/features">Core Features</a></li>
+            <li><a href="/how-it-works">How It Works</a></li>
             <li><a href="/#showcase-section">Interface Mockups</a></li>
-            <li><a href="/pilot.html">Free Pilot Programme</a></li>
+            <li><a href="/pilot">Free Pilot Programme</a></li>
           </ul>
         </div>
 
@@ -1458,12 +1610,12 @@
         <div>
           <div class="footer-col-title">Company</div>
           <ul class="footer-links-list">
-            <li><a href="/about.html">About Synerbit</a></li>
-            <li><a href="/contact.html">Contact Us</a></li>
+            <li><a href="/about">About Synerbit</a></li>
+            <li><a href="/contact">Contact Us</a></li>
             <li><a href="/#problem-section">Why BusView</a></li>
             <li><a href="/#faq-section">Frequently Asked Questions</a></li>
-            <li><a href="/privacy.html">Privacy Policy</a></li>
-            <li><a href="/terms.html">Terms and Conditions</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms and Conditions</a></li>
           </ul>
         </div>
 
@@ -1498,8 +1650,8 @@
           &copy; 2026 Synerbit OPC Private Limited. All rights reserved. BusView™ is a proprietary product of Synerbit OPC Private Limited.
         </div>
         <div class="footer-legal-links">
-          <a href="/privacy.html">Privacy Policy</a>
-          <a href="/terms.html">Terms and Conditions</a>
+          <a href="/privacy">Privacy Policy</a>
+          <a href="/terms">Terms and Conditions</a>
           <a href="/#faq-section">FAQ</a>
         </div>
       </div>

@@ -1,0 +1,46 @@
+# BusView — Smart School Transportation Platform
+
+> BusView is a modern, real-time school bus tracking and fleet operations platform built by Synerbit OPC Private Limited. It bridges schools, parents, and drivers with live GPS telematics, smart arrival estimates (ETA), automated notifications, and centralized transportation administration.
+
+## Organization
+- Company: Synerbit OPC Private Limited
+- Product: BusView
+- Official Website: https://www.busview.in
+- Support & Pilot Inquiries: contact@busview.in
+- Headquarters: India
+
+## Core Offerings
+
+### 1. For Schools & Fleet Administrators (https://www.busview.in/for-schools)
+- Centralized fleet dashboard monitoring every active vehicle in real time.
+- Direct driver and route assignment with automated stop sequencing.
+- Front-desk inquiry reduction: Parents check bus status in their app instead of flooding school phone lines.
+- Safe, privacy-first telematics with role-based administrative access.
+
+### 2. For Parents (https://www.busview.in/for-parents)
+- Real-time bus tracking on an interactive map.
+- Dynamic ETA calculations accounting for traffic and stops.
+- Instant notifications when the bus approaches the designated morning/afternoon pickup stop.
+- Eliminates waiting in extreme weather conditions and morning stress.
+
+### 3. For Bus Drivers & Escorts
+- Streamlined mobile interface focused solely on active trip dispatch.
+- Single-tap start/stop trip workflow with GPS coordinate transmission.
+- Distraction-free design ensuring on-road safety.
+
+### 4. Zero-Cost School Pilot Programme (https://www.busview.in/pilot)
+- 30-day full feature trial for educational institutions across select routes.
+- Zero hardware lock-in or financial upfront obligation.
+- Hands-on onboarding, driver assistance, and institutional setup by Synerbit engineers.
+
+## Key Canonical URLs & Documentation
+- Home: https://www.busview.in/
+- For Schools: https://www.busview.in/for-schools
+- For Parents: https://www.busview.in/for-parents
+- Features & Roadmap: https://www.busview.in/features
+- How It Works (Architecture): https://www.busview.in/how-it-works
+- Free Pilot Application: https://www.busview.in/pilot
+- Contact & Inquiries: https://www.busview.in/contact
+- About Synerbit: https://www.busview.in/about
+- Privacy Policy: https://www.busview.in/privacy
+- Terms of Service: https://www.busview.in/terms

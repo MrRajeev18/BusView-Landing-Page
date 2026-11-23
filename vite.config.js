@@ -5,6 +5,17 @@ import { defineConfig } from 'vite';
 function cleanUrlsPlugin() {
   return {
     name: 'clean-urls-generator',
+    configureServer(server) {
+      server.middlewares.use((req, res, next) => {
+        const url = req.url ? req.url.split('?')[0] : '';
+        const pages = ['for-schools', 'for-parents', 'features', 'how-it-works', 'about', 'pilot', 'privacy', 'terms', 'contact'];
+        const trimmed = url.replace(/^\//, '').replace(/\/$/, '');
+        if (pages.includes(trimmed)) {
+          req.url = `/${trimmed}.html`;
+        }
+        next();
+      });
+    },
     closeBundle() {
       const distDir = resolve(__dirname, 'dist');
       const pages = ['for-schools', 'for-parents', 'features', 'how-it-works', 'about', 'pilot', 'privacy', 'terms', 'contact'];

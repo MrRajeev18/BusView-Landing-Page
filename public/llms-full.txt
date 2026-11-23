@@ -1,0 +1,31 @@
+# BusView — Comprehensive System Overview & Product Specifications
+Initiative of Synerbit OPC Private Limited | Official Canonical URL: https://www.busview.in
+
+## Executive Summary
+BusView is a purpose-built school transportation management platform designed to eliminate daily uncertainty in student transit. It unifies school authorities, bus drivers, and parents onto an integrated, real-time tracking network.
+
+## Core Problem Solved
+Traditional school transportation suffers from three fundamental issues:
+1. Operational Blind Spots: School administrators have little or no visibility into where buses are once they depart campus gates.
+2. Front-Desk Overload: When traffic delays occur, school phone lines are overwhelmed by anxious parents inquiring about arrival times.
+3. Parent Anxiety & Weather Exposure: Parents and children are forced to wait outdoors at bus stops without knowing whether the vehicle is early, delayed, or on schedule.
+
+## The BusView Architecture
+The platform operates on a coordinated three-layer architecture:
+1. Driver Telematics: Drivers utilize a lightweight mobile application or onboard device to transmit continuous GPS location beacons throughout designated morning and afternoon runs.
+2. Central Processing: High-frequency coordinates are mapped against scheduled stops, calculating dynamic arrival times and generating automated geofence alerts.
+3. Stakeholder Interfaces:
+   - Schools access a web management console to view all active routes, drivers, and vehicles on a consolidated map.
+   - Parents access an intuitive mobile portal to monitor their child's specific assigned bus, receiving arrival warnings when the vehicle is 5-10 minutes away.
+
+## Institutional Pilot Programme
+Synerbit OPC Private Limited offers accredited schools a 30-day zero-cost pilot program. Key terms:
+- No institutional software fee during the trial.
+- Dedicated onboarding and configuration support.
+- Direct pilot request at https://www.busview.in/pilot or via contact@busview.in.
+
+## Legal and Regulatory Compliance
+- Operator: Synerbit OPC Private Limited, India.
+- Privacy Standard: Child and student data privacy is strictly protected. Only authorized guardians paired with student IDs can track their designated bus. Location data is ephemeral and retained strictly for security and administrative audits.
+- Privacy Policy: https://www.busview.in/privacy
+- Terms and Conditions: https://www.busview.in/terms
