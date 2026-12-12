@@ -107,7 +107,7 @@ function initMobileNavigation() {
 
   // Auto-close on resize to desktop
   window.addEventListener('resize', () => {
-    if (window.innerWidth > 768 && drawer.classList.contains('open')) {
+    if (window.innerWidth > 1080 && drawer.classList.contains('open')) {
       closeMenu();
     }
   }, { passive: true });

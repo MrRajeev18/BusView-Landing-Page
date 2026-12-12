@@ -80,10 +80,12 @@
 <body>
   <header class="site-header">
     <div class="container nav-container">
+      <!-- Left: BusView Logo -->
       <a href="/" class="brand-link" aria-label="BusView Homepage">
         <img src="/assets/busview-logo.svg" alt="BusView Logo" class="brand-logo-img" />
       </a>
 
+      <!-- Middle: Navigation Links -->
       <nav aria-label="Main Navigation">
         <ul class="nav-links">
           <li class="nav-item"><a href="/">Home</a></li>
@@ -96,13 +98,15 @@
         </ul>
       </nav>
 
+      <!-- Right: Action CTAs -->
       <div class="nav-actions">
-        <a href="/contact" class="btn btn-secondary btn-sm">Contact Us</a>
+        <a href="/pilot" class="btn btn-pilot-nav btn-sm">Free Pilot</a>
+        <a href="/contact" class="btn btn-primary btn-sm">Request a Demo</a>
       </div>
 
       <!-- Mobile Hamburger Button -->
       <button class="mobile-menu-btn" aria-label="Toggle navigation menu" aria-expanded="false">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
           <line x1="3" y1="12" x2="21" y2="12"></line>
           <line x1="3" y1="6" x2="21" y2="6"></line>
           <line x1="3" y1="18" x2="21" y2="18"></line>
@@ -118,8 +122,11 @@
       <a href="/features">Features</a>
       <a href="/how-it-works">How It Works</a>
       <a href="/about">About Us</a>
-      <a href="/contact">Contact Us</a>
-      <a href="/" class="btn btn-primary" style="margin-top: 10px;">Back to Home</a>
+      <a href="/contact">Contact</a>
+      <div class="mobile-drawer-actions">
+        <a href="/pilot" class="btn btn-pilot-nav">Join Free Pilot</a>
+        <a href="/contact" class="btn btn-primary">Request a Demo</a>
+      </div>
     </div>
   </header>
 
